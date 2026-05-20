@@ -171,10 +171,33 @@ elif poder_de_ataque > defesa_do_monstro:
 doador_idade = int(input("Digite sua idade: ")) 
 peso_doador = float(input("Digite seu peso: "))
 
-if doador_idade >= 16 and doador_idade <= 69 and peso_doador > 50.0:
-    print("Apto para doar sangue")
+if doador_idade >= 16 and doador_idade <= 69:
+    idade_valida = True
 else:
-    print("Não apto para doar sangue")
+    idade_valida = False
+
+if idade_valida and peso_doador > 50.0:
+    print("Doador apto")
+else:
+    print("Não pode doar sangue")
+
+#Exercício 14: Calculadora de Imposto de Renda Enunciado: Peça o salário do usuário.
+#Se for até R$ 2.000,00: "Isento de Imposto"
+#Se for entre R$ 2.000,01 e R$ 5.000,00: O imposto é de 10% sobre o salário.
+#Acima de R$ 5.000,00: O imposto é de 20% sobre o salário. Calcule e mostre o valor do imposto.
+
+salario_atual = float(input("Digite seu salario atual: "))
+if salario_atual < 2000.0:
+    print("Isento de imposto")
+elif salario_atual >= 2001.0 and salario_atual < 5000.0:
+    imposto = salario_atual * 0.10
+    salario_novo = salario_atual - imposto
+    print(f"Seu salario com o desconto do imposto é de: {salario_novo}")
+elif salario_atual >= 5000.0:
+    imposto = salario_atual * 0.20
+    salario_novo = salario_atual - imposto
+    print(f"Seu salario com o desconto do imposto é de: {salario_novo}")
+
 
 
 
