@@ -52,7 +52,7 @@ else:
 #Exercício 6: Sinal de Trânsito Simples Enunciado: Crie uma variável sinal = "vermelho". 
 #Se o sinal for igual a "verde", exiba "Siga". Se não, exiba "Pare". 
 
-sinal = input("Qual a cor do farol (verde/amarela/vermelha)").lower
+sinal = input("Qual a cor do farol (verde/amarela/vermelha)").lower()
 if sinal == "verde":
     print("Siga")
 elif sinal == "amarelo":
